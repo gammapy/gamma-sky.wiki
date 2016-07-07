@@ -1,11 +1,6 @@
-Welcome to the gamma-sky.net wiki!
-
-Here you will find the full documentation to our website, **<http://gamma-sky.net>**.
-
-
 # Idea
 
-gamma-sky.net is a novel interactive website designed for exploring the gamma-ray sky.
+**[gamma-sky.net](http://gamma-sky.net)** is a novel interactive website designed for exploring the gamma-ray sky.
 
 It is designed for professional astronomers and the general public alike.
 

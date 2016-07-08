@@ -4,7 +4,7 @@
 
 It is designed for professional astronomers and the general public alike.
 
-We've organized catalog data tables from gamma-ray sources and pinpointed them onto a three-dimensional sky map. This interconnection between tables and images allows for easily navigating the sky and comparing data across various catalogs. Our website allows users to quickly browse or deeply investigate a source.
+We've overlaid survey images of varying energies onto a three-dimensional sky map, then pinpointed gamma-ray source catalog data onto the sphere. This setup allows for easily navigating the sky and comparing data across catalogs.Our website allows users to quickly browse or deeply investigate a source.
 
 ###Open-source, open-data
 
@@ -15,43 +15,45 @@ We have made all of our data, from catalogs to images, freely available to every
 
 * Gamma-ray images displayed on a sphere visualization
 
-* Pan and zoom features
+* Pan and zoom
 
 * Powerful search tools to locate objects by name, association or coordinate position
 
-* Export and share a specific view of the sky map
+* Export and share a certain view of the sky map
 
-* Informative pop-ups over each plot for quick browsing
+* Toggle and view specific catalog layers and sky images
+
+* Informative pop-ups over each source
 
 <br>
 # Data
 
-The resource incorporates high-energy survey images and catalog information generated with Python scripts. We are currently using data from the [Fermi Large Area Telescope (Fermi-LAT)](http://fermi.gsfc.nasa.gov/), specifically the 3FGL and 2FHL catalogs.
+The resource incorporates high-energy survey images and catalog information generated from the 3FGL and 2FHL catalogs of the [Fermi Large Area Telescope (Fermi-LAT)](http://fermi.gsfc.nasa.gov/). We also implemented the [SNRcat](http://www.physics.umanitoba.ca/snr/SNRcat/) catalog.
 
-We will soon add survey images from the [Planck satellite](http://www.esa.int/Our_Activities/Space_Science/Planck) to the website. We also plan on implementing the [High Energy Stereoscopic System (H.E.S.S)](https://www.mpi-hd.mpg.de/hfm/HESS/) Galactic Plane survey upon its public release.
+We will soon add more all-sky image and catalog data to the website, including from the [Planck satellite](http://www.esa.int/Our_Activities/Space_Science/Planck) and the [High Energy Stereoscopic System (H.E.S.S)](https://www.mpi-hd.mpg.de/hfm/HESS/) Galactic Plane survey upon its public release.
 
 <br>
 # Implementation
-
-* The sphere interface was created and the maps were masked over using the [Aladin Lite](http://aladin.u-strasbg.fr/aladin.gml) tool.
 
 * The [Gammapy](http://docs.gammapy.org/en/latest/) and [Astropy](http://www.astropy.org/) Python packages were used to make scripts that generate catalog and map data.
 
 * The architecture of our static webpage is organized with the [Angular 2](https://angular.io/) framework. Using Angular, we've compiled the site into a single-page app.
 
-<br>
-# Status
+* The sphere interface was created and the maps were overlaid using the [Aladin Lite](http://aladin.u-strasbg.fr/aladin.gml) tool.
 
-Our website is a new project, having been deployed very recently in early June 2016.
+<br>
+# Status + Plan
+
+Our website is a new project, having been deployed very recently in **early June 2016**.
 
 We have plans for many further implementations for the portal, including visualizations such as Python-generated light curves.
 
 <br>
 # Join Us!
 
-We hope to collaborate with others to expand the content of our website.
+We continue to expand our website and its content through collaborations and feedback.
 
-If you would like to contribute data or code, or simply give us feedback and feature requests, contact [Christoph Deil](https://github.com/cdeil) or [Arjun Voruganti](https://github.com/vorugantia). We would greatly appreciate it!
+If you would like to contribute data or code, or simply leave us comments and feature requests, contact [Christoph Deil](https://github.com/cdeil) or [Arjun Voruganti](https://github.com/vorugantia). We would greatly appreciate it!
 
 <br>
 ## Acknowledgements
@@ -59,3 +61,5 @@ If you would like to contribute data or code, or simply give us feedback and fea
 * Centre de Données astronomiques de Strasbourg (CDS) for producing and hosting HIPS images, and developing the Aladin Lite client
 
 * GitHub Pages for hosting our website
+
+* Data resources: [Fermi-LAT](http://fermi.gsfc.nasa.gov/), [SNRcat](http://www.physics.umanitoba.ca/snr/SNRcat/)

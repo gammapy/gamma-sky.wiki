@@ -1,47 +1,56 @@
 # Introduction
 
-This webpage has some information for developers.
+gamma-sky.net is an open-source, open data webpage, released under the MIT license.
+You are welcome to use and modify it as you like (basically the MIT license says that you have to give attribution when copying and modifying the code).
+
+We would love to get contributions!
+
+This page has some information for developers.
 If you would like to run the webpage on your local machine or contribute some data or feature, please read this.
 And if you have any questions or issues, please contact us, we're happy to help.
 
-# How it works
+* gamma-sky.net is implemented as a [single-page application](https://en.wikipedia.org/wiki/Single-page_application)
+* gamma-sky.net is a static website hosted on Github pages.
+* [Python](https://www.python.org/) scripts are used to prepare the input data.
+* The single-page application is implemented using the https://angular.io/ framework.
+* For visualisation http://aladin.u-strasbg.fr/AladinLite/ is used.
 
-* gamma-sky.net is implemented as a [single-page application](https://en.wikipedia.org/wiki/Single-page_application). It is a static website.
+# Getting started
+
+## Repo
+
+To get started with gamma-sky net development, start by cloning the `gamma-sky` git repo:
+
+    $ git clone https://github.com/gammapy/gamma-sky
+    $ cd gamma-sky
+
+All the code to produce the website is there.
+
+## Python
+
 * To prepare the image and catalog data for the webpage [Python](https://www.python.org/) scripts are used.
   The following packages are used for part of the process:
   * http://www.astropy.org/
   * http://gammapy.org/
   * http://healpy.readthedocs.io/
-* The single-page application is implemented using the https://angular.io/ framework.
-* For visualisation http://aladin.u-strasbg.fr/AladinLite/ is used.
-* The website is hosted on Github pages.
 
-# Getting started
+To install this software, we recommend you use Python 3.5 and get it from https://www.continuum.io/downloads .
+
+    conda install --file requirements.txt
+
+Once you have the Python packages installed, you can use these commands
+
+    $ python make.py maps
+    $ python make.py catalog
 
 ## Javascript
-
-To get started with gamma-sky net development, start by installing some things:
 
 * Install Node (https://nodejs.org/). This will install the NPM (https://www.npmjs.com/) package management command line tool.
 * Install the Angular CLI (https://cli.angular.io/) using this command: `npm install -g angular-cli`
 
-## Repo
-
-Next clone the `gamma-sky` git repo:
-
-    $ git clone https://github.com/gammapy/gamma-sky
-    $ cd gamma-sky
-
 Install all NPM packages used by the website (this will take a few minutes and download 250 MB of files into the `node_modules` folder, that's how modern Javascript works these days, it's normal).
 
     $ npm install
-
-## Python
-
-Prepare the input data
-
-    $ python make.py maps
-    $ python make.py catalog
 
 ## Serve
 

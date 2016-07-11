@@ -25,8 +25,6 @@ To get started with gamma-sky net development, start by installing some things:
 
 Next clone the `gamma-sky` git repo:
 
-::
-
     $ git clone https://github.com/gammapy/gamma-sky
     $ cd gamma-sky
 

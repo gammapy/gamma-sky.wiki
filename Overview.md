@@ -26,13 +26,7 @@ We have made all of our data, from catalogs to images, freely available to every
 * Informative pop-ups over each source
 
 <br>
-# Data
 
-The resource incorporates high-energy survey images and catalog information generated from the 3FGL and 2FHL catalogs of the [Fermi Large Area Telescope (Fermi-LAT)](http://fermi.gsfc.nasa.gov/). We've also implemented the [SNRcat](http://www.physics.umanitoba.ca/snr/SNRcat/) catalog (currently using a version from 2015-02-08).
-
-We will soon add more all-sky image and catalog data to the website, including from the [Planck satellite](http://www.esa.int/Our_Activities/Space_Science/Planck) and the [High Energy Stereoscopic System (H.E.S.S)](https://www.mpi-hd.mpg.de/hfm/HESS/) Galactic Plane survey upon its public release.
-
-<br>
 # Implementation
 
 * The [Gammapy](http://docs.gammapy.org/en/latest/) and [Astropy](http://www.astropy.org/) Python packages were used to make scripts that generate catalog and map data.

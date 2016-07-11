@@ -32,3 +32,13 @@ Install all NPM packages used by the website (this will take a few minutes and d
 
     $ npm install
 
+Prepare the input data
+
+    $ python make.py maps
+    $ python make.py catalog
+
+Now you should be able to serve the gamma-sky app:
+
+    $ ng serve
+
+This should compile the app and open up your webbrowser after a few seconds.

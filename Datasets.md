@@ -8,11 +8,12 @@ Currently the webpage contains the following image and catalog data.
 
 # Images
 
-Images are displayed with 
+Survey images are prepared in [HIPS](http://aladin.u-strasbg.fr/hips/) format.
+CDS is prividing [300+ survey images in HIPS format](http://aladin.u-strasbg.fr/hips/list).
 
-* Fermi-LAT
-* Coming soon: Planck
-* Wanted: H.E.S.S.
+The main image we display at the moment is a [Fermi-LAT color image](http://alasky.u-strasbg.fr/Fermi/Color/):
+* best pixel size of 0.014 deg
+* RGB in energy bands R=0.3-1GeV, G=1-3GeV, B=3-300GeV
 
 # Catalogs
 

@@ -1,7 +1,10 @@
-Welcome to the gamma-sky.net wiki!
+# gamma-sky.net Documentation
 
-Here you will find the full documentation to our website, **<http://gamma-sky.net>**.
+This wiki contains the documentation for the website **<http://gamma-sky.net>**.
 
-Our website launched in early June 2016 and is being developed at the [Max-Planck-Institut für Kernphysik (MPIK)](https://www.mpi-hd.mpg.de/mpi/en/start/) in Heidelberg, Germany.
+To get an overview, please check out the [poster presented at Gamma 2016](https://github.com/gammapy/gammaskynet-gamma2016/blob/master/gamma-sky.net.pdf)
 
-Created by [Christoph Deil](https://github.com/cdeil) and [Arjun Voruganti](https://github.com/vorugantia).
+## Contact
+
+Created by [Christoph Deil](https://github.com/cdeil) and [Arjun Voruganti](https://github.com/vorugantia)
+from [Max-Planck-Institut für Kernphysik (MPIK)](https://www.mpi-hd.mpg.de/mpi/en/start/) in Heidelberg, Germany in June 2016.

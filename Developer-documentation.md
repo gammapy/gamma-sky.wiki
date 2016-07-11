@@ -18,10 +18,14 @@ And if you have any questions or issues, please contact us, we're happy to help.
 
 # Getting started
 
+## Javascript
+
 To get started with gamma-sky net development, start by installing some things:
 
 * Install Node (https://nodejs.org/). This will install the NPM (https://www.npmjs.com/) package management command line tool.
 * Install the Angular CLI (https://cli.angular.io/) using this command: `npm install -g angular-cli`
+
+## Repo
 
 Next clone the `gamma-sky` git repo:
 
@@ -32,10 +36,14 @@ Install all NPM packages used by the website (this will take a few minutes and d
 
     $ npm install
 
+## Python
+
 Prepare the input data
 
     $ python make.py maps
     $ python make.py catalog
+
+## Serve
 
 Now you should be able to serve the gamma-sky app:
 

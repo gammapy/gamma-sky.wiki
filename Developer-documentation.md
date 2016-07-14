@@ -1,19 +1,21 @@
 # Introduction
 
 gamma-sky.net is an open-source, open data webpage, released under the MIT license.
-You are welcome to use and modify it as you like (basically the MIT license says that you have to give attribution when copying and modifying the code).
+You are welcome to use and modify it as you like. (Basically the MIT license says that you have to give attribution when copying and modifying the code).
 
 We would love to receive contributions!
 
 This page has some information for developers.
-If you would like to run the webpage on your local machine or contribute some data or feature, please read this.
-And if you have any questions or issues, please contact us, we're happy to help.
+If you would like to run the webpage on your local machine or contribute some data or feature, please read the instructions below.
+If you have any further questions or issues, please contact us; we're happy to help.
 
-* gamma-sky.net is implemented as a [single-page application](https://en.wikipedia.org/wiki/Single-page_application)
+### Our implementation:
+
+* gamma-sky.net is implemented as a [single-page application](https://en.wikipedia.org/wiki/Single-page_application).
 * gamma-sky.net is a static website hosted on Github pages.
 * [Python](https://www.python.org/) scripts are used to prepare the input data.
-* The single-page application is implemented using the https://angular.io/ framework.
-* For visualisation http://aladin.u-strasbg.fr/AladinLite/ is used.
+* The single-page application is implemented with the [Angular 2](https://angular.io/) framework.
+* For visualisation [Aladin Lite](http://aladin.u-strasbg.fr/AladinLite/) is used.
 
 # Getting started
 
@@ -38,7 +40,7 @@ To install this software, we recommend you use Python 3.5 and get it from https:
 
     conda install --file requirements.txt
 
-Once you have the Python packages installed, you can use these commands
+Once you have the Python packages installed, you can use these commands:
 
     $ python make.py maps
     $ python make.py catalog

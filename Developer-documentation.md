@@ -58,4 +58,4 @@ Now you should be able to serve the gamma-sky app:
 
     $ ng serve
 
-This should compile the app and open up your webbrowser after a few seconds.
+This should compile the app and open up your web browser after a few seconds.

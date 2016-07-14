@@ -3,7 +3,7 @@
 gamma-sky.net is an open-source, open data webpage, released under the MIT license.
 You are welcome to use and modify it as you like (basically the MIT license says that you have to give attribution when copying and modifying the code).
 
-We would love to get contributions!
+We would love to receive contributions!
 
 This page has some information for developers.
 If you would like to run the webpage on your local machine or contribute some data or feature, please read this.

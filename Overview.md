@@ -2,7 +2,7 @@
 
 **[gamma-sky.net](http://gamma-sky.net)** is a novel interactive website designed for exploring the gamma-ray sky.
 
-It is designed for professional astronomers and the general public alike.
+It is geared towards both professional astronomers and the general public.
 
 We've overlaid survey images of varying energies onto a three-dimensional sky map, then pinpointed gamma-ray source catalog data onto the sphere. This setup allows for easily navigating the sky and comparing data across catalogs.Our website allows users to quickly browse or deeply investigate a source.
 

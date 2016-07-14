@@ -2,7 +2,7 @@
 
 This wiki contains the documentation for the website **<http://gamma-sky.net>**.
 
-To get an overview, please check out the [poster presented at Gamma 2016](https://github.com/gammapy/gammaskynet-gamma2016/blob/master/gamma-sky.net.pdf).
+Check out our [poster presented at Gamma 2016](https://github.com/gammapy/gammaskynet-gamma2016/blob/master/gamma-sky.net.pdf) for an overview of the site.
 
 ## Contact
 

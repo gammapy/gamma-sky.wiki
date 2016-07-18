@@ -61,3 +61,10 @@ Now you should be able to serve the gamma-sky app:
     $ ng serve
 
 This should compile the app and open up your web browser after a few seconds.
+
+
+## Note: Line endings
+
+Our project's code uses LF line endings. If you are using OS X or Linux, this should not be something to worry about, as these operating systems are already configured in this way. However, if you are on a Windows machine, we ask you to change your line endings by running the following command. More information can be found [here](https://help.github.com/articles/dealing-with-line-endings/).
+
+    $ git config --global core.autocrlf true

@@ -63,8 +63,18 @@ Now you should be able to serve the gamma-sky app:
 This should compile the app and open up your web browser after a few seconds.
 
 
-## Note: Line endings
+# Note:
+
+## Line endings
 
 Our project's code uses LF line endings. If you are using OS X or Linux, this should not be something to worry about, as these operating systems are already configured in this way. However, if you are on a Windows machine, we ask you to change your line endings by running the following command. More information can be found [here](https://help.github.com/articles/dealing-with-line-endings/).
 
     $ git config --global core.autocrlf true
+
+## Updating node modules
+
+If you pull from the repo and can't successfully build on `ng serve` anymore, you will most likely have to update your node modules. You can do this by simply calling the following:
+
+    $ rm -r node_modules
+    $ npm install
+    $ ng serve

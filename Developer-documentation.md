@@ -71,10 +71,18 @@ Our project's code uses LF line endings. If you are using OS X or Linux, this sh
 
     $ git config --global core.autocrlf true
 
-## Updating node modules
+## Updating packages/node modules
 
-If you pull from the repo and can't successfully build on `ng serve` anymore, you will most likely have to update your node modules. You can do this by simply calling the following:
+If you pull from the repo and can't successfully build on `ng serve` anymore, you will most likely have to update (or downgrade) your . Check to see if you're up-to-date with the project's packages by calling:
 
-    $ rm -r node_modules
+    $ npm outdated
+
+From here, you can update a specific package with:
+
+    $ npm update [package name]@[version]
+
+Another solution is to reinstall and update your node modules in the project folder as a whole. You can do so by calling the following:
+
+    $ rm -rf node_modules
     $ npm install
     $ ng serve

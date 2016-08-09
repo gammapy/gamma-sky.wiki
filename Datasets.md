@@ -17,8 +17,15 @@ The main image we display at the moment is a [Fermi-LAT color image](http://alas
 
 # Catalogs
 
+See http://gamma-sky.net/cat
+
+## Fermi-LAT
+
 * [LAT 4-year Point Source Catalog (3FGL)](http://fermi.gsfc.nasa.gov/ssc/data/access/lat/4yr_catalog/)
 * [Second Fermi-LAT Catalog of High-Energy Sources (2FHL)](http://fermi.gsfc.nasa.gov/ssc/data/access/lat/2FHL/)
+
+## SNRcat
+
 * [SNRcat](http://www.physics.umanitoba.ca/snr/SNRcat/) catalog (accessed 2015-02-08)
 
 ## TeV source catalog

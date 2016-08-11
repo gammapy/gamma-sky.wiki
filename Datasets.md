@@ -15,6 +15,19 @@ The main image we display at the moment is a [Fermi-LAT color image](http://alas
 * Best pixel size of 0.014 deg
 * RGB in energy bands R=0.3-1GeV, G=1-3GeV, B=3-300GeV
 
+In the toolbox drop down labeled "Base image layer", we currently display these additional surveys:
+
+* [Planck R2 LFI Color 30-44-70 GHz](http://alasky.u-strasbg.fr/PLANCK/R2/LFI_Color_30_44_70)
+* [Planck R1 HFI Color 353-545-857 GHz](http://alasky.u-strasbg.fr/PLANCK/HFIColor353-545-857)
+* [Planck R2 HFI Color 353-545-857 GHz](http://alasky.u-strasbg.fr/PLANCK/R2/HFI_Color_353_545_857)
+* [Haslam 408 (radio)](http://alasky.u-strasbg.fr/Haslam408)
+* [Spitzer GLIMPSE360](http://www.spitzer.caltech.edu/glimpse360/aladin/data)
+* [IRIS Band 4-100um](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/IRIS_4)
+* [CGPS-VGPS CONT](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/CGPS_VGPS_CONT/)
+* [AKARI 90um](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/AKARI_WideS)
+
+(Note: some of the links may be broken.)
+
 # Catalogs
 
 See http://gamma-sky.net/cat

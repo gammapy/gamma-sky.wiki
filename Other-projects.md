@@ -1,12 +1,3 @@
-If you like gamma-sky.net, you might also like the following other projects:
-
-* [Fermi-LAT 3FGL Catalog - Interactive Table](http://fermi.gsfc.nasa.gov/ssc/data/access/lat/4yr_catalog/3FGL-table/) by [Daniel Kocevski](https://github.com/dankocevski)
-* [SNRCat](http://www.physics.umanitoba.ca/snr/SNRcat/)
-* [TeVCat2](http://tevcat2.uchicago.edu/) by Scott Wakely and Deirdre Horan
-* [Chromoscope](http://www.chromoscope.net/)
-* [ASDC ASI](http://www.asdc.asi.it/) resources like [fermi3fgl](http://www.asdc.asi.it/fermi3fgl/) and [tgevcat](http://www.asdc.asi.it/tgevcat/)
-
-
 # Introduction
 
 The webpage presents gamma-ray data (mostly images and catalog) as well as other multi-wavelength data that is useful to investigate and understand the gamma-ray data.

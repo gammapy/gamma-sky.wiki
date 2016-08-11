@@ -28,7 +28,7 @@ In the toolbox drop down labeled "Base image layer", we currently display these 
 
 (Note: some of the links may be broken.)
 
-You're welcome to request for another survey to be added to the website. As a start, you can look through the HiPS database mentioned above.
+You're welcome to request for another survey to be added to the website. As a start, you can look through CDS' HiPS database mentioned above.
 
 # Catalogs
 

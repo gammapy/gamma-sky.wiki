@@ -39,7 +39,7 @@ See http://gamma-sky.net/cat
 * [Open TeV source catalog](https://gammapy.github.io/gamma-cat/)
 
 We're not using [TeVCat](http://tevcat.uchicago.edu/) because
-the [TeVCat terms](http://tevcat.uchicago.edu/terms)say "Users may not perform systematic downloads of TeVCat data for any purpose ...", i.e. the data isn't openly available for download.
+the [TeVCat terms](http://tevcat.uchicago.edu/terms) say "Users may not perform systematic downloads of TeVCat data for any purpose ...", i.e. the data isn't openly available for download.
 
 ## Fermi-LAT
 

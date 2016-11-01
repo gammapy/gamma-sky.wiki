@@ -38,12 +38,12 @@ All the code to produce the website is there.
 
 To install this software, we recommend you use Python 3.5 and get it from https://www.continuum.io/downloads .
 
+    conda config --add channels conda-forge
     conda install --file requirements.txt
 
 Once you have the Python packages installed, you can use these commands:
 
-    $ python make.py maps
-    $ python make.py catalog
+    $ python make.py make cat
 
 ## Javascript
 

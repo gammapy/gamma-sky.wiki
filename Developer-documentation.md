@@ -39,11 +39,12 @@ All the code to produce the website is there.
 To install this software, we recommend you use Python 3.5 and get it from https://www.continuum.io/downloads .
 
     conda config --add channels conda-forge
-    conda install --file requirements.txt
+    conda install cython numpy pandas click astropy healpy
+    pip install git+https://github.com/gammapy/gammapy.git#egg=gammapy
 
 Once you have the Python packages installed, you can use these commands:
 
-    $ python make.py make cat
+    $ python make.py make cat all
 
 ## Javascript
 

@@ -44,7 +44,7 @@ To install this software, we recommend you use Python 3.5 and get it from https:
 
 Once you have the Python packages installed, you can use these commands:
 
-    $ python make.py make cat all
+    $ python make.py cat all
 
 ## Javascript
 

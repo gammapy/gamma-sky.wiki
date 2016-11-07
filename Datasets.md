@@ -25,6 +25,7 @@ In the toolbox drop down labeled "Base image layer", we currently display these 
 * [IRIS Band 4-100um](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/IRIS_4)
 * [CGPS-VGPS CONT](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/CGPS_VGPS_CONT/)
 * [AKARI 90um](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/AKARI_WideS)
+* [INTEGRAL IBIS Color](http://skies.esac.esa.int/Integral/color/)
 
 (Note: some of the links may be broken.)
 

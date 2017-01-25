@@ -40,7 +40,9 @@ We have made all of our data, from catalogs to images, freely available to every
 
 Our website is a new project, having been deployed very recently in **early June 2016**.
 
-Future plans involve implementing many new features, like visualizations and Python-generated light curves.
+gamma-sky.net was presented at the Gamma 2016 conference. The conference proceeding can be viewed here: http://aip.scitation.org/doi/abs/10.1063/1.4969002.
+
+Future plans involve implementing many new features, like Python-generated light curves and other visualizations.
 
 <br>
 # Join Us!

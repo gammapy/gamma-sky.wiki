@@ -40,7 +40,7 @@ We have made all of our data, from catalogs to images, freely available to every
 
 Our website is a new project, having been deployed very recently in **early June 2016**.
 
-We have plans for many further implementations for the portal, including visualizations such as Python-generated light curves.
+Future plans involve implementing many new features, like visualizations and Python-generated light curves.
 
 <br>
 # Join Us!

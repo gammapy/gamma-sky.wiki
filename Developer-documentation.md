@@ -64,7 +64,7 @@ Now you should be able to serve the gamma-sky app:
 This should compile the app and open up your web browser after a few seconds.
 
 
-# Note:
+# Notes:
 
 ## Line endings
 
@@ -87,3 +87,9 @@ Another solution is to reinstall and update your node modules in the project fol
     $ rm -rf node_modules
     $ npm install
     $ ng serve
+
+## Google Analytics
+
+We have implemented tracking via Google Analytics in v0.3 of gamma-sky.net. The tracking code was simply added to the `index.html` file and triggers when the user loads the webpage. However, since the website is a single-page Angular2 application, changing routes from e.g. the MapView to the CatView will not trigger a new pageview. A workaround must be implemented (many exist) in order to track the website's individual views.
+
+Currently, only users with permission may view the status of gamma-sky.net on Google Analytics.

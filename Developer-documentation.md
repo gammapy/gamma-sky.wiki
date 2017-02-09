@@ -64,6 +64,49 @@ Now you should be able to serve the gamma-sky app:
 This should compile the app and open up your web browser after a few seconds.
 
 
+# Deploying to GitHub Pages
+
+We set up our project so that all scripts and raw code are located only in the `master` branch, while only our bundled app is located in the `gh-pages` branch.
+
+## General steps
+
+#### These steps that must be taken to deploy any changes in the code to GitHub Pages.
+
+This first line is used to build and bundle the app into the `dist` folder using angular-cli (in the `master` branch).
+
+    $ ng build --target=production --base-href ./
+
+Next, we call the following commands to copy our bundled files to the `gh-pages` branch:
+
+    $ git checkout gh-pages
+    $ git rm -rf .
+    $ git checkout master -- dist
+    $ mv dist/* .
+    $ rmdir dist
+
+Lastly, commit and push to `gh-pages`:
+
+    $ git add .
+    $ git commit -m '<commit message>'
+    $ git push --force origin gh-pages
+
+Be sure to check the website and ensure everything is working properly!
+
+
+## Configure what gets bundled in `dist`
+
+If any other files that are not within the `src/app` directory need to be sent to the `gh-pages` branch (e.g. JSON data files), you can configure the "assets" property of `angular-cli.json`:
+
+```
+...
+"assets": [
+   ...
+  <add file/folder here - base directory is "src">
+      ]
+```
+
+
+
 # Notes:
 
 ## Line endings

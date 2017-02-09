@@ -66,7 +66,7 @@ This should compile the app and open up your web browser after a few seconds.
 
 # Deploying to GitHub Pages
 
-We set up our project so that all scripts and raw code are located only in the `master` branch, while only our bundled app is located in the `gh-pages` branch.
+We set up our project so that all scripts and raw code are located in the `master` branch, while only our bundled app is located in the `gh-pages` branch.
 
 ## General steps
 

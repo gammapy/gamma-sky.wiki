@@ -74,22 +74,22 @@ We set up our project so that all scripts and raw code are located in the `maste
 
 This first line is used to build and bundle the app into the `dist` folder using angular-cli (in the `master` branch).
 
-    $ ng build --target=production --base-href ./
+    ng build --target=production --base-href ./
 
 Next, we call the following commands to copy our bundled files to the `gh-pages` branch:
 
-    $ git checkout gh-pages
-    $ git rm -rf .
-    $ git checkout HEAD -- .gitignore
-    $ git checkout master -- dist
-    $ mv dist/* .
-    $ rmdir dist
+    git checkout gh-pages
+    git rm -rf .
+    git checkout HEAD -- .gitignore
+    git checkout master -- dist
+    mv dist/* .
+    rmdir dist
 
 Lastly, commit and push to `gh-pages`:
 
-    $ git add .
-    $ git commit -m '<commit message>'
-    $ git push --force origin gh-pages
+    git add .
+    git commit -m '<commit message>'
+    git push --force origin gh-pages
 
 Be sure to check the website and ensure everything is working properly!
 

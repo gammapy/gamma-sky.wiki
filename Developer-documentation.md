@@ -80,6 +80,7 @@ Next, we call the following commands to copy our bundled files to the `gh-pages`
 
     $ git checkout gh-pages
     $ git rm -rf .
+    $ git checkout HEAD -- .gitignore
     $ git checkout master -- dist
     $ mv dist/* .
     $ rmdir dist

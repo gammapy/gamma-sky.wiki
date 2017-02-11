@@ -1,6 +1,6 @@
 # gamma-sky.net Documentation
 
-This wiki contains the documentation for the website ~~**<http://gamma-sky.net>**~~ (Use http://gammapy.github.io/gamma-sky for now).
+This wiki contains the documentation for the website **<http://gamma-sky.net>**.
 
 \***Check out our [Gamma 2016 conference proceeding](http://aip.scitation.org/doi/abs/10.1063/1.4969002)** for an overview of the site. The original poster presented at the conference can be viewed [here](https://github.com/gammapy/gammaskynet-gamma2016/blob/master/gamma-sky.net.pdf).
 

@@ -66,41 +66,55 @@ This should compile the app and open up your web browser after a few seconds.
 
 # Deploying to GitHub Pages
 
-We set up our project so that all scripts and raw code are located in the `master` branch, while only our bundled app is located in the `gh-pages` branch.
-
-## General steps
+We set up our project so that all scripts and raw code are located in the `master` branch, while only our bundled app is located in the `gh-pages` branch. We clean the version history of the `gh-pages` branch on each deploy.
 
 #### These steps that must be taken to deploy any changes in the code to GitHub Pages.
 
-\*Note: Make sure the `dist/` directory has been temporarily removed from `.gitignore` in the `master` branch. Then the following commit can be made:
+## Build step
 
-    git add .gitignore && git commit -m 'prepare for deploy'
-
-This first line is used to build and bundle the app into the `dist` folder using angular-cli (in the `master` branch).
+This step bundles files in a `dist/` folder. From the `master` branch, call:
 
     ng build --target=production --aot=false --base-href ./
 
-Next, we call the following commands to copy our bundled files to the `gh-pages` branch:
+## Create deploy repo
 
-    git checkout gh-pages
-    git rm -rf .
-    git checkout HEAD -- .gitignore
-    git checkout master -- dist
-    mv dist/* .
-    rmdir dist
+#### If you're deploying for the **first time**:
 
-Lastly, commit and push to `gh-pages`:
+    git clone git@github.com:gammapy/gamma-sky.git gamma-sky-deploy
+    cd gamma-sky-deploy/
 
-    git add .
-    git commit -m '<commit message>'
-    git push --force origin gh-pages
+Otherwise:
 
-Be sure to check the website and ensure everything is working properly!
+    cd ..
+    cd gamma-sky-deploy/
 
+## Clean `gh-pages` branch
+
+The following will wipe the contents and clear the git history in the `gh-pages` branch:
+
+    git symbolic-ref HEAD refs/heads/gh-pages
+    rm .git/index
+    git clean -fdx
+
+## Copy over contents of `dist/` folder
+
+    cp -r ../gamma-sky/dist/* .
+
+#### Optional: you can test the webpage manually by calling `python -m http.server` in console.
+
+## Finally, push to GitHub
+
+    git push -f origin gh-pages
+
+As a final check, go to http://gamma-sky.net and be sure everything is working properly!
+
+
+
+# Notes:
 
 ## Configure what gets bundled in `dist`
 
-If any other files that are not within the `src/app` directory need to be sent to the `gh-pages` branch (e.g. JSON data files), you can configure the "assets" property of `angular-cli.json`:
+When deploying the website, if any added files (that are not within `src/app`) need to be sent to the `gh-pages` branch (e.g. new data files), configure the `"assets"` property in `angular-cli.json`:
 
 ```
 ...
@@ -109,10 +123,6 @@ If any other files that are not within the `src/app` directory need to be sent t
   <add file/folder here - base directory is "src">
       ]
 ```
-
-
-
-# Notes:
 
 ## Line endings
 

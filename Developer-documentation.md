@@ -14,7 +14,7 @@ If you have any further questions or issues, please contact us; we're happy to h
 * gamma-sky.net is implemented as a [single-page application](https://en.wikipedia.org/wiki/Single-page_application).
 * gamma-sky.net is a static website hosted on Github pages.
 * [Python](https://www.python.org/) scripts are used to prepare the input data.
-* The single-page application is implemented with the [Angular 2](https://angular.io/) framework.
+* The single-page application is implemented with the [Angular](https://angular.io/) framework.
 * For visualisation [Aladin Lite](http://aladin.u-strasbg.fr/AladinLite/) is used.
 
 # Getting started

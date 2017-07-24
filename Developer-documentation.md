@@ -72,6 +72,10 @@ We set up our project so that all scripts and raw code are located in the `maste
 
 #### These steps that must be taken to deploy any changes in the code to GitHub Pages.
 
+\*Note: Make sure the `dist/` directory has been temporarily removed from `.gitignore` in the `master` branch. Then the following commit can be made:
+
+    git add .gitignore && git commit -m 'prepare for deploy'
+
 This first line is used to build and bundle the app into the `dist` folder using angular-cli (in the `master` branch).
 
     ng build --target=production --aot=false --base-href ./

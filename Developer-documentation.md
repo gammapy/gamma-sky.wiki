@@ -70,6 +70,12 @@ We set up our project so that all scripts and raw code are located in the `maste
 
 #### These steps that must be taken to deploy any changes in the code to GitHub Pages.
 
+## Prepare data
+
+To refresh the data directory, in case any changes have been made, call in the root directory:
+
+    python make.py all
+
 ## Build step
 
 This step bundles files in a `dist/` folder. From the `master` branch, call:

@@ -104,19 +104,24 @@ The following will wipe the contents and clear the git history in the `gh-pages`
     rm .git/index
     git clean -fdx
 
-## Copy over contents of `dist/` folder
+## Copy over contents of `dist/` folder and commit
 
     cp -r ../gamma-sky/dist/* .
+    git add .
+    git commit -m <commit message>
 
-#### Optional: you can test the webpage manually by calling `python -m http.server` in console.
+## Testing before deploy with `http.server`
+
+    python -m http.server
 
 ## Finally, push to GitHub
 
-    git add .
-    git commit -m <commit message>
+
     git push -f origin gh-pages
 
-As a final check, go to http://gamma-sky.net and be sure everything is working properly!
+## Testing after deploy
+
+As a final check, go to http://gamma-sky.net (wait a minute for the page to update) and be sure everything is working properly!
 
 
 

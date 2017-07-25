@@ -6,7 +6,17 @@ This wiki contains the documentation for the website **<http://gamma-sky.net>**.
 
 ## User documentation
 
+[Overview](https://github.com/gammapy/gamma-sky/wiki/Overview)
+
+[Datasets](https://github.com/gammapy/gamma-sky/wiki/Datasets)
+
 ## Developer documentation
+
+[Docs](https://github.com/gammapy/gamma-sky/wiki/Developer-documentation)
+
+[Deploying the website](https://github.com/gammapy/gamma-sky/wiki/Deploy-steps)
+
+[Examples](https://github.com/gammapy/gamma-sky/wiki/Examples)
 
 ## Contact
 

@@ -112,6 +112,8 @@ The following will wipe the contents and clear the git history in the `gh-pages`
 
 ## Finally, push to GitHub
 
+    git add .
+    git commit -m <commit message>
     git push -f origin gh-pages
 
 As a final check, go to http://gamma-sky.net and be sure everything is working properly!

@@ -26,6 +26,9 @@ In the toolbox drop down labeled "Base image layer", we currently display these 
 * [CGPS-VGPS CONT](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/CGPS_VGPS_CONT/)
 * [AKARI 90um](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/AKARI_WideS)
 * [INTEGRAL IBIS Color](http://skies.esac.esa.int/Integral/color/)
+* [ROSAT all-sky](http://cade.irap.omp.eu/documents/Ancillary/4Aladin/RASS/)
+* [XMM-Newton EPIC](http://skies.esac.esa.int/XMM-Newton/EPIC-RGB/)
+* [SUZAKU](http://darts.isas.jaxa.jp/pub/judo2/HiPS/suzaku/)
 
 (Note: some of the links may be broken.)
 
@@ -33,7 +36,7 @@ You're welcome to request for another survey to be added to the website. As a st
 
 # Catalogs
 
-See http://gamma-sky.net/cat
+See http://gamma-sky.net/#/cat
 
 ## TeV sources
 
@@ -45,7 +48,7 @@ the [TeVCat terms](http://tevcat.uchicago.edu/terms) say "Users may not perform 
 ## Fermi-LAT
 
 * [LAT 4-year Point Source Catalog (3FGL)](http://fermi.gsfc.nasa.gov/ssc/data/access/lat/4yr_catalog/)
-* [Second Fermi-LAT Catalog of High-Energy Sources (2FHL)](http://fermi.gsfc.nasa.gov/ssc/data/access/lat/2FHL/)
+* [Third Fermi-LAT Catalog of High-Energy Sources (3FHL)](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/3FHL/)
 
 ## SNRcat
 

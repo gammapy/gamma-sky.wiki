@@ -99,6 +99,7 @@ Otherwise:
 
 The following will wipe the contents and clear the git history in the `gh-pages` branch:
 
+    git checkout gh-pages
     git symbolic-ref HEAD refs/heads/gh-pages
     rm .git/index
     git clean -fdx

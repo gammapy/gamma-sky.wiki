@@ -86,6 +86,7 @@ This step bundles files in a `dist/` folder. From the `master` branch, call:
 
 #### If you're deploying for the **first time**:
 
+    cd ..
     git clone git@github.com:gammapy/gamma-sky.git gamma-sky-deploy
     cd gamma-sky-deploy/
 

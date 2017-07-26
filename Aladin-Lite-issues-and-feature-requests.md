@@ -9,6 +9,7 @@ A collection of questions (things we weren't able to figure out by ourselves) an
 # Feature requests
 
 * Can we control the order of the list of images the user can select?
+* Instead of being limited to the default surveys in the list of images, can we select any survey available on the [CDS HiPS list](http://aladin.unistra.fr/hips/list), perhaps using a search bar?
 * Can we set a custom local HiPS map as the default image?
 * Is it better to use an allsky JPEG or a low HiPS order?
 

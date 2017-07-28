@@ -11,6 +11,7 @@ We've overlaid survey images of varying energies onto a three-dimensional sky ma
 We have made all of our data, from catalogs to images, freely available to everyone. Our content is downloadable from our webpage. (To be implemented)
 
 <br>
+
 # Features
 
 * Gamma-ray images displayed on a sphere visualization
@@ -36,6 +37,7 @@ We have made all of our data, from catalogs to images, freely available to every
 * The sphere interface was created and the maps were overlaid using the [Aladin Lite](http://aladin.u-strasbg.fr/aladin.gml) tool.
 
 <br>
+
 # Status + Plan
 
 Our website is a new project, having been deployed very recently in **early June 2016**.
@@ -45,6 +47,7 @@ gamma-sky.net was presented at the Gamma 2016 conference in July 2016. The confe
 Future plans involve implementing many new features, like Python-generated light curves and other visualizations.
 
 <br>
+
 # Join Us!
 
 We continue to expand our website and its content through collaborations and feedback.
@@ -52,6 +55,7 @@ We continue to expand our website and its content through collaborations and fee
 If you would like to contribute data or code, or simply leave us comments and feature requests, contact [Christoph Deil](https://github.com/cdeil) or [Arjun Voruganti](https://github.com/vorugantia). We would greatly appreciate it!
 
 <br>
+
 ## Acknowledgements
 
 * Centre de Données astronomiques de Strasbourg (CDS) for producing and hosting HIPS images, and developing the Aladin Lite client

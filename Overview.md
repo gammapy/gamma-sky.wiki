@@ -60,6 +60,10 @@ If you would like to contribute data or code, or simply leave us comments and fe
 
 * Centre de Données astronomiques de Strasbourg (CDS) for producing and hosting HIPS images, and developing the Aladin Lite client
 
+* [Gammapy](http://gammapy.readthedocs.io/en/latest/) for generating catalog data.
+
+* [hipspy](http://hips.readthedocs.io/en/latest/) for generating map data.
+
 * GitHub Pages for hosting our website
 
-* Data resources: [Fermi-LAT](http://fermi.gsfc.nasa.gov/), [SNRcat](http://www.physics.umanitoba.ca/snr/SNRcat/)
+* Other ata resources: [Fermi-LAT](http://fermi.gsfc.nasa.gov/), [SNRcat](http://www.physics.umanitoba.ca/snr/SNRcat/)

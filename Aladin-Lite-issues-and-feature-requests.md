@@ -3,6 +3,7 @@ A collection of questions (things we weren't able to figure out by ourselves) an
 
 # Issues
 
+* Can we set the order of the catalog markers in the Aladin Lite configuration panel? (i.e. TeV at the top, then 3FHL, 3FGL, SNRcat.)
 * Is it possible to display a local HiPS that has only order 0, 1 or 2 (it works for 3, but not lower order?)
 * There's some drawing bugs with the Fermi color image at low resolution (lines between tiles, and some tiles at the edges missing in the default SIN projection)
 

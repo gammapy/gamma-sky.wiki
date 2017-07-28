@@ -19,9 +19,9 @@ This wiki contains the documentation for the website **<http://gamma-sky.net>**.
 
 ## Resources
 
-* [Gamma2016 conference proceeding](http://aip.scitation.org/doi/abs/10.1063/1.4969002)
+* [Gamma2016 conference proceeding](http://aip.scitation.org/doi/abs/10.1063/1.4969002) (September 2016)
 
-* [Gamma2016 conference poster](https://github.com/gammapy/gammaskynet-gamma2016/blob/master/gamma-sky.net.pdf)
+* [Gamma2016 conference poster](https://github.com/gammapy/gammaskynet-gamma2016/blob/master/gamma-sky.net.pdf) (July 2016)
 
 * [MPIK group meeting presentation](https://www.slideshare.net/vorugantia/gammaskynet-portal-to-the-gammaray-sky) (July 2017)
 

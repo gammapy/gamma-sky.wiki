@@ -6,6 +6,12 @@ A collection of questions (things we weren't able to figure out by ourselves) an
 * Is it possible to display a local HiPS that has only order 0, 1 or 2 (it works for 3, but not lower order?)
 * There's some drawing bugs with the Fermi color image at low resolution (lines between tiles, and some tiles at the edges missing in the default SIN projection)
 
+# Bug reports
+
+## #1: Incorrect symbol in Aladin-Lite FOV label
+
+
+
 # Feature requests
 
 * Can we control the order of the list of images the user can select?

@@ -10,7 +10,7 @@ To refresh the data directory, in case any changes have been made, call in the r
 
     python make.py all
 
-## Set website version and Last Modified data
+## Update website version
 
 With each deploy, we should change our website version so we can begin to build a version history. For now, we are editing the `version` and `last_modified` keys in `src/data/app_info.json` by hand. In the future, we can implement a script to set new version numbers.
 

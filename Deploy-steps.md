@@ -12,7 +12,7 @@ To refresh the data directory, in case any changes have been made, call in the r
 
 ## Set website version and Last Modified data
 
-With each deploy, we should change our website version so we can begin to build a version history. For now, we are editing the `version` and `last_modified` keys in `src/data/app_info.json` by hand.
+With each deploy, we should change our website version so we can begin to build a version history. For now, we are editing the `version` and `last_modified` keys in `src/data/app_info.json` by hand. In the future, we can implement a script to set new version numbers.
 
 ## Build step
 

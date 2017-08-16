@@ -11,6 +11,7 @@ A collection of questions (things we weren't able to figure out by ourselves) an
 
 ## #1: Incorrect symbol in Aladin-Lite FOV label
 
+**Fixed by updating to aladin.js version 2017-07-26**
 
 [[images/fov_bug.PNG]]
 

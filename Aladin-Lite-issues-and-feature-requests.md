@@ -9,8 +9,6 @@ A collection of questions (things we weren't able to figure out by ourselves) an
 
 [[images/fov_bug.PNG]]
 
-But I don't see this bug on [Aladin Lite's website](http://aladin.u-strasbg.fr/AladinLite/). Has this been fixed in a more recent version of Aladin Lite?
-
 ## #2: `Cannot read property '0' of null`
 
 [[images/0_of_null_error.PNG]]

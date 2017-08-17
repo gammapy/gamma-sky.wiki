@@ -13,13 +13,13 @@ A collection of questions (things we weren't able to figure out by ourselves) an
 
 [[images/0_of_null_error.PNG]]
 
-This error message appears on gamma-sky.net and Aladin Lite's website. I've noticed it when you pan any image, while the FOV is zoomed out to ~180° (i.e. I didn't notice this issue when zoomed in on a survey.)
+This error message appears when you pan any image while the FOV is zoomed out to ~180° (i.e. I didn't notice this issue when zoomed in on a survey.)
 
 ## #3: `Cannot read property 'style' of null`
 
 [[images/double_click_on_map_error.PNG]]
 
-This error message appears on gamma-sky.net and Aladin Lite's website. It happens when you pan the map using a double-click with the mouse.
+This error message appears when you pan the map using a double-click with the mouse.
 
 ## #4 Tiles not drawn at the edge of the sphere
 

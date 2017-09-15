@@ -2,12 +2,17 @@
 
 We set up our project so that all scripts and raw code are located in the `master` branch, while only our bundled app is located in the `gh-pages` branch. We clean the version history of the `gh-pages` branch on each deploy.
 
+The basic idea is that to deploy you have cloned the `gamma-sky` repo twice:
+* In a directory `gamma-sky` where you are in the `master` branch and generate the files and app
+* In a directory `gamma-sky-deploy` where you are in the `gh-pages` branch and commit and deploy the app
+
 #### These steps that must be taken to deploy any changes in the code to GitHub Pages.
 
 ## Prepare data
 
 To refresh the data directory, in case any changes have been made, call in the root directory:
 
+    python make.py fetch all
     python make.py all
 
 ## Update website version

@@ -66,4 +66,11 @@ The following will wipe the contents and clear the git history in the `gh-pages`
 
 ## Testing after deploy
 
-As a final check, go to http://gamma-sky.net (wait a minute for the page to update) and be sure everything is working properly!
+As a final check, go check the webpage online to see if it is working properly!
+
+It's here:
+
+* http://gammapy.github.io/gamma-sky
+* http://gamma-sky.net 
+
+Usually it takes a minute to update, sometimes a few minutes.
